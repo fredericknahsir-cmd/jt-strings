@@ -54,3 +54,7 @@ analyze.addEventListener("click", analyzeMessage);
 for (let i = 0; i < words.length; i++) {
     console.log(`${i}: ${words[i]}`);
 }
+
+const ticket = String(clean.length).padStart(4, "0");
+const divider = "-".repeat(20);
+const last = clean.at(-1) ?? "";
