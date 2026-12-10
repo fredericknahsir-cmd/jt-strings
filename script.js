@@ -50,3 +50,7 @@ Word count: ${words.length}`;
 }
 
 analyze.addEventListener("click", analyzeMessage);
+
+for (let i = 0; i < words.length; i++) {
+    console.log(`${i}: ${words[i]}`);
+}
