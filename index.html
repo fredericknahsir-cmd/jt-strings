@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MessageLab</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main>
+        <h1>MessageLab</h1>
+        <textarea for="message" rows="4">URGENT: The moon delivery is late.</textarea>
+        <button id="analyze">Analyze message</button>
+        <pre id="report" aria-live="polite"></pre>
+    </main>
+    <script src="script.js"></script>
+
+    <label for="keyword">Search keyword:</label>
+    <input id="keyword" value="moon">
+
+    <label for="replacement">Replacement text:</label>
+    <input id="replacement" value="pizza">
+</body>
+</html>
